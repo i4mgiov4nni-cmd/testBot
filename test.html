@@ -1,0 +1,22 @@
+<html>
+  <script type='text/javascript'>
+	function initEmbeddedMessaging() {
+		try {
+			embeddedservice_bootstrap.settings.language = 'ro'; // For example, enter 'en' or 'en-US'
+
+			embeddedservice_bootstrap.init(
+				'00DgN000000LLnp',
+				'MRO_Virtual_Shop_Business_Deployment',
+				'https://mro-crm--devr5.sandbox.my.site.com/ESWMROVirtualShopBusin1768236957580',
+				{
+					scrt2URL: 'https://mro-crm--devr5.sandbox.my.salesforce-scrt.com'
+				}
+			);
+		} catch (err) {
+			console.error('Error loading Embedded Messaging: ', err);
+		}
+	};
+</script>
+<script type='text/javascript' src='https://mro-crm--devr5.sandbox.my.site.com/ESWMROVirtualShopBusin1768236957580/assets/js/bootstrap.min.js' onload='initEmbeddedMessaging()'></script>
+
+</html>
